@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+
+  <general>
+    <identifier>
+      <catalog>Intellismith</catalog>
+      <entry>intellismith-induction-v2.0</entry>
+    </identifier>
+    <title>
+      <langstring xml:lang="en">Intellismith 3D Induction Experience</langstring>
+    </title>
+    <language>en</language>
+    <description>
+      <langstring xml:lang="en">
+        A fully gamified, 3D induction experience for new Intellismith associates.
+        Covers core services, culture values, field scenarios, and a final assessment quiz.
+        Built with Three.js, GSAP, and SCORM 1.2 tracking.
+      </langstring>
+    </description>
+    <keyword>
+      <langstring xml:lang="en">induction, onboarding, gamification, 3D, SCORM</langstring>
+    </keyword>
+  </general>
+
+  <lifecycle>
+    <version>
+      <langstring xml:lang="en">2.0</langstring>
+    </version>
+    <status>
+      <source><langstring xml:lang="en">LOMv1.0</langstring></source>
+      <value><langstring xml:lang="en">Final</langstring></value>
+    </status>
+    <contribute>
+      <role>
+        <source><langstring xml:lang="en">LOMv1.0</langstring></source>
+        <value><langstring xml:lang="en">Author</langstring></value>
+      </role>
+      <entity>Intellismith</entity>
+    </contribute>
+  </lifecycle>
+
+  <technical>
+    <format>text/html</format>
+    <requirement>
+      <type>
+        <source><langstring xml:lang="en">LOMv1.0</langstring></source>
+        <value><langstring xml:lang="en">Browser</langstring></value>
+      </type>
+      <name>
+        <source><langstring xml:lang="en">LOMv1.0</langstring></source>
+        <value><langstring xml:lang="en">Any</langstring></value>
+      </name>
+      <minimumversion>Chrome 80 / Firefox 75 / Edge 80</minimumversion>
+    </requirement>
+  </technical>
+
+  <educational>
+    <learningresourcetype>
+      <source><langstring xml:lang="en">LOMv1.0</langstring></source>
+      <value><langstring xml:lang="en">Exercise</langstring></value>
+    </learningresourcetype>
+    <interactivitylevel>
+      <source><langstring xml:lang="en">LOMv1.0</langstring></source>
+      <value><langstring xml:lang="en">very high</langstring></value>
+    </interactivitylevel>
+    <typicallearningtime>
+      <datetime>PT20M</datetime>
+      <description>
+        <langstring xml:lang="en">Approximately 15-20 minutes</langstring>
+      </description>
+    </typicallearningtime>
+  </educational>
+
+</lom>
